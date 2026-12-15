@@ -4,6 +4,11 @@ Le poste de travail des appels d'offres : on dépose un DAO et ses pièces, on o
 
 > **Promesse :** deux heures plus tard, un mémoire technique structuré sur la grille d'évaluation, prêt à relire et à signer.
 
+![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
+![pytest](https://img.shields.io/badge/tests-pytest-brightgreen)
+![RAG](https://img.shields.io/badge/RAG-BM25%20local-6E4AFF)
+
 ## Démarrage
 
 ```bash
@@ -108,6 +113,25 @@ après son remplacement. Régénérer : `python3 demo/generer.py` (Chrome requis
 | `docs/09-identite.md` | nom, signe, couleurs, typographie |
 | `docs/10-securite.md` | état des lieux sécurité et correctifs |
 | `docs/11-architecture-backend.md` | canevas du back-end : chaîne d'une requête, décisions par fonctionnalité |
+
+## Stack
+
+| Couche | Technologie |
+|---|---|
+| Backend | FastAPI (Python), SQLite, pypdf, httpx |
+| Frontend | React 18, Vite, Tailwind CSS limité à Rare UI, Motion, sonner |
+| IA | API RodiumAi (compatible OpenAI) : extraction, rapprochement, rédaction |
+| Local | Tesseract (OCR), recherche BM25 |
+| Déploiement | Docker Compose, Caddy |
+
+Part du code source, en lignes :
+
+```
+JavaScript/JSX  █████████░░░░░░░░░░░░░░░░░  36 %
+Python          ████████░░░░░░░░░░░░░░░░░░  30 %
+TypeScript      ████░░░░░░░░░░░░░░░░░░░░░░  17 %
+CSS             ████░░░░░░░░░░░░░░░░░░░░░░  17 %
+```
 
 ## Outils utilisés
 
